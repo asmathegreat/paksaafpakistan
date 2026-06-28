@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "366229720126",
+    "project_id": "recyclingapp-5b41e",
+    "storage_bucket": "recyclingapp-5b41e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366229720126:android:3f28d22e09bbd34933156f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "366229720126-ad0a3ieg8uh8eaa187m46ats050umt0d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_project",
+            "certificate_hash": "2057febf6564320b1ddadb9a49fc11b88961c2ed"
+          }
+        },
+        {
+          "client_id": "366229720126-0uq67qfqj2k5cipioudode68a1s7s3bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyJdzmo7OUxC9GGM2SN4P93yyvyUhAZo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "366229720126-0uq67qfqj2k5cipioudode68a1s7s3bd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
